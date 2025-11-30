@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data>
+  <row>
+    <name>Ivan GPT</name>
+    <age>20.0</age>
+    <city>Kyiv</city>
+  </row>
+  <row>
+    <name>Petro Claude</name>
+    <age>25.0</age>
+    <city>Lviv</city>
+  </row>
+  <row>
+    <name>Oksana Gemini</name>
+    <age>30.0</age>
+    <city>Odesa</city>
+  </row>
+  <row>
+    <name>Andriy Deepseek</name>
+    <age>22.0</age>
+    <city>Kharkiv</city>
+  </row>
+  <row>
+    <name>Oleksandr Copilot</name>
+    <age>19.0</age>
+    <city>Paris</city>
+  </row>
+</data>
